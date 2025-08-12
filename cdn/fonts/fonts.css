@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  src: url("./Poppins/Poppins-Black.ttf");
+}
+
+@font-face {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  src: url("./Poppins/Poppins-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Poppins", sans-serif;
+  src: url("./Poppins/Poppins-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  src: url("./Poppins/Poppins-Thin.ttf");
+}
+
+@font-face {
+  font-family: "Monda";
+  src: url("./Monda/Monda-Medium.ttf");
+}
+
+@font-face {
+  font-family: "Monda";
+  font-weight: 800;
+  src: url("./Monda/Monda-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Monda";
+  font-weight: 600;
+  src: url("./Monda/Monda-SemiBold.ttf");
+}

@@ -1,0 +1,160 @@
+@import url("../fonts/fonts.css");
+@import url("./header.css");
+@import url("./sidebar.css");
+
+:root {
+  --app-background: #dadada;
+  --black: #141414;
+  --red: #bb2124;
+  --green: #22bb33;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Monda";
+  transition: 0.2s ease all;
+  color: var(--black);
+}
+
+body {
+  background-color: var(--black);
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("../../cdn/images/nav-bg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: rotate(10deg);
+  transform-origin: center;
+  opacity: 0.8;
+  filter: blur(20px);
+  z-index: -1;
+}
+
+#root {
+  height: 100vh;
+}
+
+p,
+li,
+button,
+span,
+textarea,
+input {
+  font-size: 12px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-pill {
+  padding: 5px 7px;
+  border-radius: 100px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+}
+
+.icon-pill:hover {
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.icon-pill:hover svg {
+  stroke: white;
+}
+
+.flex {
+  display: flex;
+}
+
+.template-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.body-container {
+  min-height: 100%;
+  flex: 1;
+}
+
+.content-area-container {
+  width: 100%;
+  flex: 1;
+  border-top-left-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px;
+}
+
+.content-area {
+  width: 100%;
+  height: inherit;
+  flex: 1;
+  background-color: white;
+  border-radius: 10px 0 0 10px;
+  padding: 15px;
+  box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+}
+
+.page-heading {
+  font-size: 20px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 5px;
+  color: white;
+}
+
+.count-pill {
+  width: 25px;
+  height: 25px;
+  padding: 10px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--red);
+  color: white;
+}
+
+.delete-button,
+.edit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.delete-button {
+  background-color: var(--red);
+  border: 2px solid var(--red);
+}
+
+.edit-button {
+  background-color: var(--green);
+  border: 2px solid var(--green);
+}
+
+.delete-button svg,
+.edit-button svg {
+  stroke: white;
+}

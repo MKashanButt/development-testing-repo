@@ -1,0 +1,32 @@
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  padding: 10px;
+  flex: 1;
+}
+
+header .logo h1 {
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: white;
+}
+
+header .profile {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  justify-content: end;
+  padding-left: 50px;
+}
+
+header .profile div {
+  padding: 18px;
+  border-radius: 100px;
+  background-color: white;
+}

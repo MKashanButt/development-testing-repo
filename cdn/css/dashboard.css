@@ -1,0 +1,348 @@
+.dashboard-container {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr;
+  gap: 10px;
+}
+
+.sheet-view {
+  background-color: var(--app-background);
+  padding: 10px;
+  border-radius: 10px;
+  flex: 1;
+}
+
+.sheet-view > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sheet-view > div span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 2px;
+  border-radius: 100%;
+}
+
+.sheet-view .company-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: transparent;
+  margin: 5px 0;
+}
+
+.sheet-view .sheet-search-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.sheet-view .sheet-search-form input {
+  all: unset;
+  font-size: 12px;
+  padding: 5px 10px;
+}
+.sheet-view .sheet-search-form button {
+  all: unset;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sheet-view .sheet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sheet-view .sheet-list > div {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.sheet-view .sheet-list > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sheet-view .sheet-list > div > div img {
+  border-radius: 10px;
+}
+
+.sheet-view .sheet-list > div > p {
+  margin-top: -5px;
+}
+
+.sheet-chart {
+  display: grid;
+  grid-column: span 2;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.sheet-chart .sheet-overview {
+  padding: 10px;
+  background-color: var(--app-background);
+  border-radius: 10px;
+}
+
+.sheet-chart .sheet-overview > h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sheet-chart .sheet-overview > h2 span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 5px;
+  border-radius: 100%;
+}
+
+.sheet-chart .sheet-overview > h2 span svg {
+  width: 15px;
+  height: 15px;
+}
+
+.sheet-chart .sheet-data {
+  grid-column: span 2;
+  padding: 10px;
+  background-color: var(--app-background);
+  border-radius: 10px;
+}
+
+.sheet-chart .sheet-data > h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sheet-chart .sheet-data .data-counters {
+  width: 100%;
+}
+
+.sheet-chart .sheet-data .data-counters .counter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.sheet-chart .sheet-data .data-counters .counter h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-bar {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+}
+
+.progress-bar progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  appearance: none;
+  border: none;
+  border-radius: 25px;
+}
+
+.main-progress::-webkit-progress-value {
+  background-color: var(--green);
+  border-radius: 25px;
+}
+
+.secondary-progress::-webkit-progress-value {
+  background-color: var(--light-gray);
+  border-radius: 25px;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-list .notifications > h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0 0 0;
+}
+
+.notification-list .notifications > h2 span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--app-background);
+  padding: 5px;
+  border-radius: 100%;
+}
+
+.notification-list .notifications > h2 span svg {
+  width: 15px;
+  height: 15px;
+}
+
+.notification-list .notifications .notification-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.notification-list .notifications .notification-container .notification {
+  background-color: var(--app-background);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.notification-list .notifications .notification-container .notification > p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notification-list
+  .notifications
+  .notification-container
+  .notification
+  > p
+  svg {
+  width: 20px;
+  height: 20px;
+  stroke: white;
+}
+
+.notification-list
+  .notifications
+  .notification-container
+  .notification
+  > p
+  span:nth-of-type(2) {
+  font-weight: bold;
+}
+
+.notification-list
+  .notifications
+  .notification-container
+  .notification
+  > p
+  span:nth-of-type(1) {
+  padding: 5px;
+  border-radius: 25px;
+  background-color: var(--red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-list .notifications .view-all-notifications {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 2px solid var(--green);
+  background-color: var(--green);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notification-list .notifications .view-all-notifications:hover {
+  background-color: white;
+  color: var(--green);
+}
+
+.notification-list .notifications .view-all-notifications:hover span svg {
+  stroke: var(--green);
+}
+
+.notification-list .notifications .view-all-notifications span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-list .notifications .view-all-notifications span svg {
+  stroke: white;
+}
+
+.notification-list .messages > h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0 0 0;
+}
+
+.notification-list .messages > h2 span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--app-background);
+  padding: 5px;
+  border-radius: 100%;
+}
+
+.notification-list .messages > h2 span svg {
+  width: 15px;
+  height: 15px;
+}
+
+.notification-list .messages .message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.notification-list .messages .message-list .message {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 10px;
+  background-color: var(--app-background);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.notification-list .messages .message-list .message img {
+  border-radius: 10px;
+}
+
+.notification-list .messages .message-list .message p:nth-of-type(1) {
+  font-weight: bold;
+  text-wrap: unset;
+}
